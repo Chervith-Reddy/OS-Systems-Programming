@@ -1,0 +1,11 @@
+*.o
+*.d
+*.asm
+*.sym
+a.out
+cshark
+bakery
+xv6-kernel/kernel/kernel
+xv6-kernel/user/_*
+xv6-kernel/fs.img
+xv6-kernel/.gdbinit
